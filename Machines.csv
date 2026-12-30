@@ -1,0 +1,13 @@
+﻿machine_id,machine_name,machine_type,production_area,installation_date,criticality,rated_capacity_units_per_hour
+M01,Conveyor 01,Conveyor,Assembly,6/10/2019,High,155
+M02,Hydraulic Press 02,Hydraulic Press,Packaging,3/24/2022,Medium,118
+M03,CNC Lathe 03,CNC Lathe,CNC,2/18/2021,Low,165
+M04,Industrial Robot 04,Industrial Robot,Welding,6/4/2019,High,147
+M05,Compressor 05,Compressor,Assembly,12/29/2019,Medium,80
+M06,Packaging Unit 06,Packaging Unit,Packaging,8/5/2021,Low,178
+M07,Conveyor 07,Conveyor,CNC,8/17/2022,High,154
+M08,Hydraulic Press 08,Hydraulic Press,Welding,7/15/2022,Medium,157
+M09,CNC Lathe 09,CNC Lathe,Assembly,7/12/2021,Low,84
+M10,Industrial Robot 10,Industrial Robot,Packaging,2/20/2023,High,119
+M11,Compressor 11,Compressor,CNC,6/19/2021,Medium,111
+M12,Packaging Unit 12,Packaging Unit,Welding,11/25/2019,Low,172

@@ -1,0 +1,131 @@
+maintenance_id,date,machine_id,maintenance_type,issue_category,maintenance_downtime_hours,maintenance_cost_inr,technician_team
+MT-0001,1/15/2025,M01,Corrective,Overheating,1.84,11087.56,Team 4
+MT-0002,2/10/2025,M01,Corrective,Component wear,2.77,9607.5,Team 4
+MT-0003,2/23/2025,M01,Corrective,Component wear,3.23,4881,Team 4
+MT-0004,3/21/2025,M01,Preventive,Routine service,1.66,4644.93,Team 1
+MT-0005,3/24/2025,M01,Preventive,Component wear,5.25,5379.2,Team 3
+MT-0006,10/5/2025,M01,Corrective,Component wear,5.96,10950.68,Team 4
+MT-0007,12/10/2025,M01,Corrective,Component wear,2.54,10118.45,Team 4
+MT-0008,12/25/2025,M01,Corrective,Component wear,5.81,11866.76,Team 3
+MT-0009,3/24/2025,M02,Corrective,Overheating,5.26,14833.48,Team 4
+MT-0010,4/23/2025,M02,Corrective,Excess vibration,2.08,12010.71,Team 2
+MT-0011,4/26/2025,M02,Corrective,Pressure issue,4.92,12737.01,Team 4
+MT-0012,6/9/2025,M02,Preventive,Routine service,6.32,2482.92,Team 3
+MT-0013,7/17/2025,M02,Preventive,Excess vibration,1.44,1253.72,Team 4
+MT-0014,7/19/2025,M02,Preventive,Overheating,5.8,6475.72,Team 1
+MT-0015,8/9/2025,M02,Inspection,Overheating,1.93,5867.82,Team 3
+MT-0016,10/14/2025,M02,Inspection,Excess vibration,1.87,2564.29,Team 4
+MT-0017,10/27/2025,M02,Inspection,Overheating,1.34,2914.83,Team 3
+MT-0018,1/12/2025,M03,Corrective,Component wear,5.09,11292.5,Team 3
+MT-0019,1/28/2025,M03,Corrective,Pressure issue,6.88,7727.73,Team 4
+MT-0020,2/13/2025,M03,Corrective,Excess vibration,5.41,12567.01,Team 3
+MT-0021,2/23/2025,M03,Corrective,Overheating,2.92,12248.1,Team 1
+MT-0022,3/1/2025,M03,Corrective,Routine service,5.38,7913.68,Team 4
+MT-0023,3/3/2025,M03,Preventive,Component wear,3.04,3755.75,Team 3
+MT-0024,3/28/2025,M03,Preventive,Routine service,2.55,6050.98,Team 2
+MT-0025,4/3/2025,M03,Corrective,Component wear,4.44,8280.56,Team 4
+MT-0026,5/14/2025,M03,Preventive,Pressure issue,5.26,2852.34,Team 4
+MT-0027,6/3/2025,M03,Inspection,Routine service,1.39,2661.55,Team 2
+MT-0028,6/8/2025,M03,Corrective,Overheating,5.38,15417.12,Team 1
+MT-0029,6/12/2025,M03,Corrective,Component wear,5.04,6804.61,Team 2
+MT-0030,7/2/2025,M03,Preventive,Pressure issue,4.3,5596.63,Team 4
+MT-0031,7/19/2025,M03,Preventive,Pressure issue,1.34,2780.24,Team 4
+MT-0032,7/24/2025,M03,Corrective,Component wear,2.96,2677.15,Team 3
+MT-0033,7/27/2025,M03,Corrective,Excess vibration,5.37,14135.89,Team 2
+MT-0034,8/27/2025,M03,Corrective,Routine service,4.29,13288.12,Team 1
+MT-0035,9/11/2025,M03,Corrective,Pressure issue,3.71,8200.17,Team 1
+MT-0036,9/25/2025,M03,Inspection,Overheating,0.97,6540.35,Team 1
+MT-0037,11/1/2025,M03,Preventive,Overheating,5.35,1841.28,Team 3
+MT-0038,11/16/2025,M03,Corrective,Routine service,3.72,10730.58,Team 2
+MT-0039,11/19/2025,M03,Preventive,Pressure issue,4.65,909.43,Team 1
+MT-0040,1/4/2025,M04,Preventive,Overheating,5.82,5249.75,Team 3
+MT-0041,1/6/2025,M04,Preventive,Component wear,2.88,5670.44,Team 2
+MT-0042,1/26/2025,M04,Corrective,Component wear,3.97,7114.67,Team 2
+MT-0043,5/18/2025,M04,Preventive,Pressure issue,6.39,832.84,Team 1
+MT-0044,3/3/2025,M05,Corrective,Excess vibration,3.86,6864.16,Team 2
+MT-0045,6/1/2025,M05,Corrective,Excess vibration,3.58,14255.63,Team 4
+MT-0046,7/22/2025,M05,Corrective,Component wear,6.28,13688.11,Team 2
+MT-0047,8/9/2025,M05,Corrective,Excess vibration,4.86,3040.08,Team 2
+MT-0048,8/31/2025,M05,Inspection,Component wear,1.35,3459.19,Team 3
+MT-0049,9/16/2025,M05,Preventive,Pressure issue,5.59,4332.2,Team 1
+MT-0050,9/23/2025,M05,Corrective,Component wear,6.97,5305.74,Team 3
+MT-0051,11/29/2025,M05,Preventive,Overheating,1.12,1620.86,Team 1
+MT-0052,12/20/2025,M05,Corrective,Component wear,2.65,13178.65,Team 3
+MT-0053,12/23/2025,M05,Corrective,Excess vibration,6.33,3886.94,Team 4
+MT-0054,4/24/2025,M06,Preventive,Component wear,2.7,1678.56,Team 3
+MT-0055,5/13/2025,M06,Inspection,Routine service,1.72,5718.11,Team 3
+MT-0056,7/19/2025,M06,Preventive,Pressure issue,6.73,1902.96,Team 3
+MT-0057,8/10/2025,M06,Corrective,Routine service,1.43,7823.57,Team 2
+MT-0058,9/16/2025,M06,Inspection,Overheating,0.83,6977.38,Team 1
+MT-0059,11/30/2025,M06,Preventive,Routine service,3.39,5230.86,Team 2
+MT-0060,12/5/2025,M06,Corrective,Component wear,3.89,12995.52,Team 3
+MT-0061,2/24/2025,M07,Preventive,Excess vibration,6.44,1889.85,Team 3
+MT-0062,3/6/2025,M07,Corrective,Component wear,2.44,13156.96,Team 4
+MT-0063,3/29/2025,M07,Preventive,Component wear,3.86,6629.03,Team 3
+MT-0064,4/4/2025,M07,Corrective,Overheating,1.11,14500.25,Team 3
+MT-0065,4/23/2025,M07,Inspection,Excess vibration,0.67,1262.75,Team 3
+MT-0066,4/28/2025,M07,Corrective,Component wear,3.45,9821.06,Team 4
+MT-0067,5/24/2025,M07,Corrective,Pressure issue,5.74,10148.47,Team 4
+MT-0068,6/1/2025,M07,Corrective,Excess vibration,5.09,8818.57,Team 4
+MT-0069,6/2/2025,M07,Inspection,Overheating,1.57,810.65,Team 2
+MT-0070,7/1/2025,M07,Corrective,Routine service,5.01,17086.35,Team 3
+MT-0071,7/5/2025,M07,Corrective,Pressure issue,3.01,6382.08,Team 1
+MT-0072,7/19/2025,M07,Preventive,Excess vibration,5.83,1655.33,Team 1
+MT-0073,7/24/2025,M07,Preventive,Overheating,2.66,1897.84,Team 2
+MT-0074,10/8/2025,M07,Corrective,Routine service,4.18,10192.77,Team 3
+MT-0075,10/11/2025,M07,Corrective,Pressure issue,3.14,10947.13,Team 1
+MT-0076,10/16/2025,M07,Corrective,Pressure issue,1.96,10089.51,Team 3
+MT-0077,11/22/2025,M07,Corrective,Routine service,4.07,8314.94,Team 3
+MT-0078,12/9/2025,M07,Corrective,Pressure issue,3.61,11761.9,Team 1
+MT-0079,12/14/2025,M07,Preventive,Pressure issue,1.42,1898.03,Team 2
+MT-0080,4/29/2025,M08,Inspection,Overheating,0.82,2364.18,Team 3
+MT-0081,5/14/2025,M08,Corrective,Routine service,1.38,9772.98,Team 1
+MT-0082,5/30/2025,M08,Corrective,Overheating,5.49,14245.18,Team 1
+MT-0083,6/12/2025,M08,Corrective,Overheating,2.41,5010.79,Team 3
+MT-0084,10/17/2025,M08,Corrective,Pressure issue,5.53,7369.34,Team 4
+MT-0085,10/27/2025,M08,Corrective,Component wear,6.77,6363.61,Team 1
+MT-0086,11/3/2025,M08,Inspection,Routine service,1.38,2271.46,Team 3
+MT-0087,11/10/2025,M08,Corrective,Excess vibration,5.11,10301.78,Team 1
+MT-0088,12/15/2025,M08,Inspection,Excess vibration,1.2,5298.98,Team 4
+MT-0089,7/9/2025,M09,Inspection,Component wear,1.63,2620.64,Team 1
+MT-0090,8/16/2025,M09,Inspection,Routine service,1.89,3457.04,Team 4
+MT-0091,8/19/2025,M09,Preventive,Routine service,2.71,1095.31,Team 3
+MT-0092,11/3/2025,M09,Preventive,Routine service,3.04,6431.56,Team 1
+MT-0093,11/10/2025,M09,Inspection,Overheating,0.6,966.22,Team 3
+MT-0094,12/11/2025,M09,Corrective,Excess vibration,6.65,4899.06,Team 4
+MT-0095,2/13/2025,M10,Inspection,Routine service,0.69,4526.19,Team 2
+MT-0096,3/5/2025,M10,Preventive,Routine service,4.75,1826.41,Team 2
+MT-0097,3/8/2025,M10,Corrective,Overheating,5.42,3037.84,Team 4
+MT-0098,8/5/2025,M10,Preventive,Overheating,2.07,2690.44,Team 1
+MT-0099,10/7/2025,M10,Preventive,Excess vibration,1.25,2963.61,Team 4
+MT-0100,2/7/2025,M11,Corrective,Component wear,4.08,10612.85,Team 2
+MT-0101,3/7/2025,M11,Preventive,Overheating,4.12,4486.01,Team 3
+MT-0102,3/16/2025,M11,Preventive,Routine service,2.09,3768.12,Team 3
+MT-0103,4/10/2025,M11,Preventive,Component wear,3.87,828.78,Team 4
+MT-0104,4/27/2025,M11,Preventive,Excess vibration,1.12,5825.68,Team 2
+MT-0105,5/11/2025,M11,Preventive,Pressure issue,4.85,6114.12,Team 2
+MT-0106,5/22/2025,M11,Corrective,Excess vibration,2.58,12645.16,Team 3
+MT-0107,5/27/2025,M11,Corrective,Excess vibration,5.17,9287.47,Team 1
+MT-0108,5/29/2025,M11,Preventive,Component wear,3.89,6579.19,Team 2
+MT-0109,6/5/2025,M11,Corrective,Routine service,6.85,13354.97,Team 4
+MT-0110,6/24/2025,M11,Corrective,Pressure issue,1,8841.99,Team 3
+MT-0111,7/20/2025,M11,Corrective,Overheating,4.95,16370.64,Team 3
+MT-0112,7/26/2025,M11,Preventive,Component wear,1.57,1373.86,Team 2
+MT-0113,8/18/2025,M11,Corrective,Excess vibration,6.68,13214.99,Team 2
+MT-0114,10/1/2025,M11,Corrective,Excess vibration,1.89,16127.79,Team 2
+MT-0115,10/2/2025,M11,Corrective,Component wear,5.67,13472.84,Team 4
+MT-0116,11/3/2025,M11,Preventive,Routine service,4.52,3311.58,Team 4
+MT-0117,11/28/2025,M11,Inspection,Overheating,0.57,6317.76,Team 1
+MT-0118,12/2/2025,M11,Inspection,Pressure issue,1.86,4125.33,Team 2
+MT-0119,12/26/2025,M11,Inspection,Overheating,1.54,3381.6,Team 2
+MT-0120,1/6/2025,M12,Preventive,Pressure issue,1.63,1512.17,Team 2
+MT-0121,1/13/2025,M12,Corrective,Component wear,4.02,11665.93,Team 3
+MT-0122,1/29/2025,M12,Corrective,Routine service,1.33,7091.81,Team 2
+MT-0123,2/23/2025,M12,Corrective,Excess vibration,2.66,15398.18,Team 2
+MT-0124,4/19/2025,M12,Corrective,Routine service,2.21,4984.6,Team 3
+MT-0125,5/2/2025,M12,Corrective,Overheating,5.12,14552.69,Team 2
+MT-0126,5/22/2025,M12,Inspection,Excess vibration,1.54,6672.55,Team 3
+MT-0127,6/30/2025,M12,Corrective,Overheating,2.72,5177.4,Team 4
+MT-0128,9/26/2025,M12,Corrective,Pressure issue,6.91,7548.52,Team 4
+MT-0129,10/17/2025,M12,Inspection,Component wear,1.57,5196.63,Team 4
+MT-0130,11/19/2025,M12,Preventive,Component wear,3.73,1704.1,Team 1
